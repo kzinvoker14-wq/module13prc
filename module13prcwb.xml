@@ -6,73 +6,59 @@
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
-
-        <!-- Initial State -->
+        
         <mxCell id="init" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;" vertex="1" parent="1">
           <mxGeometry x="80" y="80" width="30" height="30" as="geometry"/>
         </mxCell>
 
-        <!-- Свободен -->
         <mxCell id="free" value="Свободен" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
           <mxGeometry x="180" y="60" width="150" height="70" as="geometry"/>
         </mxCell>
 
-        <!-- Бронирован -->
         <mxCell id="reserved" value="Бронирован" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
           <mxGeometry x="380" y="60" width="150" height="70" as="geometry"/>
         </mxCell>
 
-        <!-- Заселён -->
         <mxCell id="occupied" value="Заселён" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
           <mxGeometry x="380" y="200" width="150" height="70" as="geometry"/>
         </mxCell>
 
-        <!-- Уборка -->
         <mxCell id="cleaning" value="Уборка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
           <mxGeometry x="180" y="200" width="150" height="70" as="geometry"/>
         </mxCell>
 
-        <!-- Ремонт -->
         <mxCell id="repair" value="Закрыт на ремонт" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
           <mxGeometry x="580" y="130" width="160" height="80" as="geometry"/>
         </mxCell>
 
-        <!-- init -> Свободен -->
         <mxCell id="t_init_free" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="init" target="free">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Свободен -> Бронирован -->
         <mxCell id="t_free_reserved" value="бронирование" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="free" target="reserved">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Бронирован -> Свободен -->
         <mxCell id="t_reserved_free" value="отмена брони" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="reserved" target="free">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Бронирован -> Заселён -->
         <mxCell id="t_reserved_occupied" value="заселение" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="reserved" target="occupied">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Заселён -> Уборка -->
         <mxCell id="t_occupied_clean" value="выселение" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="occupied" target="cleaning">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Уборка -> Свободен -->
         <mxCell id="t_clean_free" value="окончание уборки" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="cleaning" target="free">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Свободен -> Ремонт -->
         <mxCell id="t_free_repair" value="ремонт" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="free" target="repair">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
 
-        <!-- Ремонт -> Свободен -->
         <mxCell id="t_repair_free" value="открыть номер после ремонта" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="repair" target="free">
           <mxGeometry relative="1" as="geometry"/>
         </mxCell>
@@ -81,5 +67,6 @@
     </mxGraphModel>
   </diagram>
 </mxfile>
+
 
 
